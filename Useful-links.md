@@ -1,0 +1,3 @@
+- Tutorial React & Flux: https://www.udemy.com/learn-and-understand-reactjs/
+- Thinking in React: https://facebook.github.io/react/docs/thinking-in-react.html
+- Testing in React: http://reactjsnews.com/testing-in-react/
